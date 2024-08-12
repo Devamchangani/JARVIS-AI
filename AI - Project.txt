@@ -1,0 +1,13 @@
+Microphone
+Speech
+
+function :=
+    Open any websites                   com
+    Open My music                       com
+    present Time                        com
+    Open any file from pc               com
+    Open application on the desktop     com
+    Exit                                com
+    Play music using YT                 com
+    Chat GPT / Bard                     com
+    talk with human                     com
