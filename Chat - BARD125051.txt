@@ -1,0 +1,25 @@
+A desktop manager application is a software program that helps you to manage your remote desktop connections. It allows you to store your connection information in a centralized location, and to connect to your remote desktops with a single click.
+
+Desktop manager applications typically offer a variety of features, such as:
+
+* Support for multiple remote desktop protocols, such as RDP, SSH, and VNC
+* The ability to group your connections into folders
+* The ability to create shortcuts to your connections
+* The ability to save and load connection profiles
+* The ability to share connection profiles with other users
+* The ability to manage your passwords
+
+Desktop manager applications can be a valuable tool for anyone who needs to connect to remote desktops on a regular basis. They can save you time and hassle by making it easy to connect to your remote desktops and by keeping your connection information organized.
+
+Here are a few examples of popular desktop manager applications:
+
+* Remote Desktop Manager
+* Dameware Remote Everywhere
+* Splashtop Remote Desktop
+* TeamViewer
+* RDP Wrapper
+* mRemoteNG
+* TightVNC
+* X2Go
+
+I hope this helps!

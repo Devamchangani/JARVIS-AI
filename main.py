@@ -220,7 +220,6 @@ if __name__ == '__main__':
             if str(Data) == str(datahistory):
                 sleep(0.5)
                 pass
-
             else:
         
         # todo: Open the websites
@@ -292,9 +291,5 @@ if __name__ == '__main__':
                 Filehistory.write(Data)
                 Filehistory.close()
 
-
         except Exception as e:
             print(e)
-
-        
-       
